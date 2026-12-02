@@ -15,7 +15,6 @@ const nextConfig: NextConfig = {
   // `*.dev.tsx` files (src/app/dev) are routes only under `next dev`.
   pageExtensions: ["tsx", "ts", "jsx", "js", ...(isDev ? ["dev.tsx"] : [])],
   /* config options here */
-  reactCompiler: true,
   images: {
     remotePatterns: [
       { protocol: "https", hostname: "**.githubusercontent.com" },
@@ -36,6 +35,10 @@ const nextConfig: NextConfig = {
   typescript: {
     ignoreBuildErrors: false,
   },
+
+  cacheComponents: true,
+  partialPrefetching: true,
+  reactCompiler: true,
   turbopack: {
     rules: {
       "*.css": {
