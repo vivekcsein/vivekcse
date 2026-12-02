@@ -1,6 +1,6 @@
 {
   "name": "vivekcsein",
-  "version": "5.0.0",
+  "version": "6.0.0",
   "description": "A portfolio for Vivek CSE, a passionate software developer and technology enthusiast.",
   "private": true,
   "scripts": {
@@ -27,6 +27,9 @@
     "commitlint": "commitlint --edit"
   },
   "dependencies": {
+    "next": "16.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
     "@gsap/react": "^2.1.2",
     "@hookform/resolvers": "^5.9.1",
     "@react-three/drei": "^10.7.9",
@@ -39,10 +42,7 @@
     "gray-matter": "^4.0.3",
     "gsap": "^3.15.0",
     "lucide-react": "^1.52.0",
-    "next": "16.4.0",
     "next-themes": "^0.4.6",
-    "react": "19.3.0",
-    "react-dom": "19.3.0",
     "react-hook-form": "^7.89.0",
     "react-markdown": "^10.1.0",
     "rehype-highlight": "^7.0.2",
@@ -57,29 +57,24 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.4.2",
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "babel-plugin-react-compiler": "1.0.0",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5",
     "@commitlint/cli": "^21.2.3",
     "@commitlint/config-conventional": "^21.2.3",
     "@gltf-transform/core": "^4.5.1",
     "@gltf-transform/extensions": "^4.5.1",
     "@gltf-transform/functions": "^4.5.1",
     "@tailwindcss/postcss": "^4.3.3",
-    "@tailwindcss/turbopack": "^4.3.3",
-    "@types/node": "^20.19.43",
-    "@types/react": "^19.3.0",
-    "@types/react-dom": "^19.3.0",
     "@types/three": "^0.186.0",
-    "babel-plugin-react-compiler": "1.0.0",
     "husky": "^9.1.7",
     "knip": "^6.41.0",
     "lint-staged": "^17.6.0",
-    "meshoptimizer": "^1.3.0",
-    "tailwindcss": "^4.3.3",
-    "typescript": "^5.9.3"
-  },
-  "lint-staged": {
-    "*.{ts,tsx,js,jsx,json,jsonc}": [
-      "biome check --write --no-errors-on-unmatched"
-    ]
+    "meshoptimizer": "^1.3.0"
   },
   "packageManager": "bun@1.4.2",
   "ignoreScripts": [
